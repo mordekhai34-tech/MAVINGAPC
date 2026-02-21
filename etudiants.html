@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Étudiants</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Enregistrement Étudiant</h1>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="etudiants.html">Étudiants</a>
+<a href="paiement.html">Paiement</a>
+<a href="rapports.html">Rapports</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="container">
+<form id="formEtudiant">
+<input type="text" id="nom" placeholder="Nom complet" required>
+<input type="text" id="matricule" placeholder="Matricule" required>
+<input type="text" id="promotion" placeholder="Promotion" required>
+<button type="submit">Enregistrer</button>
+</form>
+
+<h3>Liste des étudiants</h3>
+<ul id="listeEtudiants"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
